@@ -1,0 +1,78 @@
+{
+  "vault_name": "Detect26235",
+  "vault_id": "c4b1c67fb2bc45998692d2df14dd5279",
+  "tables": [
+    {
+      "table_name": "employee_names",
+      "description": "Stores employee names from expense receipts (e.g., server names, staff names)",
+      "fields": [
+        {
+          "name": "name",
+          "type": "STRING",
+          "required": true,
+          "description": "Employee name extracted from receipt"
+        },
+        {
+          "name": "expense_id",
+          "type": "STRING",
+          "required": true,
+          "description": "Associated expense ID for tracking and audit"
+        },
+        {
+          "name": "created_at",
+          "type": "STRING",
+          "required": false,
+          "description": "ISO 8601 timestamp when record was created"
+        }
+      ]
+    },
+    {
+      "table_name": "client_names",
+      "description": "Stores client/customer names from expense receipts",
+      "fields": [
+        {
+          "name": "name",
+          "type": "STRING",
+          "required": true,
+          "description": "Client or customer name extracted from receipt"
+        },
+        {
+          "name": "expense_id",
+          "type": "STRING",
+          "required": true,
+          "description": "Associated expense ID for tracking and audit"
+        },
+        {
+          "name": "created_at",
+          "type": "STRING",
+          "required": false,
+          "description": "ISO 8601 timestamp when record was created"
+        }
+      ]
+    },
+    {
+      "table_name": "credit_cards",
+      "description": "Stores credit card numbers from expense receipts",
+      "fields": [
+        {
+          "name": "card_number",
+          "type": "STRING",
+          "required": true,
+          "description": "Credit card number (full or last 4 digits with mask)"
+        },
+        {
+          "name": "expense_id",
+          "type": "STRING",
+          "required": true,
+          "description": "Associated expense ID for tracking and audit"
+        },
+        {
+          "name": "created_at",
+          "type": "STRING",
+          "required": false,
+          "description": "ISO 8601 timestamp when record was created"
+        }
+      ]
+    }
+  ]
+}
